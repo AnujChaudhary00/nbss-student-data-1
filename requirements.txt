@@ -1,0 +1,16 @@
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+sqlmodel==0.0.38
+alembic==1.13.1
+psycopg2-binary==2.9.12
+feedparser==6.0.11
+httpx==0.27.0
+anthropic==0.26.0
+apscheduler==3.10.4
+pillow>=11.0.0
+python-dotenv==1.0.1
+python-multipart==0.0.9
+jinja2==3.1.4
+python-wordpress-xmlrpc==2.3
+pydantic-settings==2.2.1
+pytest==8.2.0
